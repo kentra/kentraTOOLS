@@ -1,0 +1,12 @@
+[submodule "kentraLISTEN"]
+	path = kentraLISTEN
+	url = git@github.com:kentra/kentraLISTEN.git
+[submodule "kentraSSH"]
+	path = kentraSSH
+	url = git@github.com:kentra/kentraSSH.git
+[submodule "kentraWATCH"]
+	path = kentraWATCH
+	url = git@github.com:kentra/kentraWATCH.git
+[submodule "kentraDWN"]
+	path = kentraDWN
+	url = git@github.com:kentra/kentraDWN.git
